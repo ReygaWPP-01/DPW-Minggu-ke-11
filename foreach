@@ -1,0 +1,7 @@
+<?php
+  $daftar_produk = ["Kopi Susu Gula Aren", "Americano", "Es Kopi Kenangan"];
+
+  foreach ($daftar_produk as $produk) {
+    echo $produk . "<br>";
+  }
+?>

@@ -1,0 +1,5 @@
+<?php
+  $harga = 18000;
+  var_dump($harga); // int(18000) — tampilkan tipe DAN nilai sekaligus
+  echo gettype($harga); // "integer" — cuma nama tipenya
+?>

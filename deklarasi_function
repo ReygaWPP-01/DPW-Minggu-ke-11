@@ -1,0 +1,7 @@
+<?php
+  function sapa() {
+    echo "Halo, selamat datang!";
+  }
+
+  sapa(); // memanggil function — SAMA PERSIS konsepnya dengan JS (W07 Bagian 6)
+?>

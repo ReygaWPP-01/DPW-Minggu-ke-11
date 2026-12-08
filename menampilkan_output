@@ -1,0 +1,8 @@
+<?php
+  $nama = "Kopi Susu Gula Aren";
+  $harga = 18000;
+
+  echo $nama;
+  echo "<br>";
+  echo "Harga: Rp " . $harga; // titik (.) untuk menggabungkan teks, BUKAN plus (+) seperti JS!
+?>

@@ -1,0 +1,6 @@
+<?php foreach ($data_produk as $produk): ?>
+  <article class="...">
+    <h3><?php echo $produk['nama']; ?></h3>
+    <p class="font-semibold text-primary"><?php echo formatRupiah($produk['harga']); ?></p>
+  </article>
+<?php endforeach; ?>

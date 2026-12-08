@@ -1,0 +1,7 @@
+<?php
+  $nama = "Kopi Susu Gula Aren";  // string
+  $harga = 18000;                  // integer (int)
+  $rating = 4.5;                    // float (angka desimal)
+  $tersedia = true;                 // boolean
+  $kategori = null;                 // null — sengaja kosong (sama seperti JS!)
+?>

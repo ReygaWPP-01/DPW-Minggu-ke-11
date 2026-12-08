@@ -1,0 +1,6 @@
+<?php
+  $daftar_produk = ["Kopi Susu Gula Aren", "Americano", "Es Kopi Kenangan"];
+
+  echo $daftar_produk[0]; // "Kopi Susu Gula Aren" — index MULAI DARI 0, SAMA seperti JS!
+  echo count($daftar_produk); // 3 — jumlah item (mirip .length JS, tapi FUNCTION, bukan property)
+?>

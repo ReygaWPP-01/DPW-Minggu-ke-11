@@ -1,0 +1,11 @@
+<?php
+  $stok = 3;
+
+  if ($stok === 0) {
+    echo "Habis";
+  } elseif ($stok < 5) {
+    echo "Stok Sedikit";
+  } else {
+    echo "Tersedia";
+  }
+?>

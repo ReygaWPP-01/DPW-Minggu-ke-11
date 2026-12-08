@@ -1,0 +1,8 @@
+<?php
+  $stok = 5;
+  $tersedia = true;
+
+  var_dump($stok > 0 && $tersedia); // true — AND
+  var_dump($stok > 0 || $stok < 0);  // true — OR
+  var_dump(!$tersedia);               // false — NOT
+?>

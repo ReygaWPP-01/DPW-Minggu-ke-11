@@ -1,0 +1,15 @@
+<!-- index.php SETELAH pakai include -->
+<?php
+  $judul_halaman = "Beranda";
+  $halaman_aktif = "beranda";
+  include "includes/header.php";
+?>
+
+  <section class="mb-12">
+    <h1 class="text-2xl md:text-4xl font-bold text-primary dark:text-secondary mb-4">Selamat Datang di Kedai Kopi Nusantara</h1>
+    <p class="text-gray-700 dark:text-gray-300">Kedai Kopi Nusantara menyajikan kopi asli Nusantara...</p>
+  </section>
+
+  <!-- ...konten khusus Beranda lainnya... -->
+
+<?php include "includes/footer.php"; ?>

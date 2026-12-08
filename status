@@ -1,0 +1,4 @@
+<?php $status = tentukanStatusStok($produk['stok']); ?>
+<span class="inline-block <?php echo warnaBadgeStok($status); ?> text-xs font-semibold px-2 py-1 rounded-full">
+  <?php echo $status; ?>
+</span>

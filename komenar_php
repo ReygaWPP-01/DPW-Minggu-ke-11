@@ -1,0 +1,9 @@
+<?php
+  // Komentar satu baris (gaya JavaScript, boleh dipakai)
+  # Komentar satu baris (gaya khusus PHP, jarang dipakai tapi valid)
+
+  /* Komentar
+     banyak baris */
+
+  $nama = "Ahmad"; // komentar di akhir baris
+?>

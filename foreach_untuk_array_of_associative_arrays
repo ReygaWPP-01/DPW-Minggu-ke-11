@@ -1,0 +1,10 @@
+<?php
+  $data_produk = [
+    ["nama" => "Kopi Susu Gula Aren", "harga" => 18000],
+    ["nama" => "Americano", "harga" => 15000],
+  ];
+
+  foreach ($data_produk as $produk) {
+    echo $produk["nama"] . " - Rp " . $produk["harga"] . "<br>";
+  }
+?>

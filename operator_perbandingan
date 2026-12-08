@@ -1,0 +1,4 @@
+<?php
+  var_dump(5 == "5");  // true — cuma bandingkan NILAI
+  var_dump(5 === "5"); // false — bandingkan NILAI DAN TIPE
+?>

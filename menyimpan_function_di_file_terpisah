@@ -1,0 +1,7 @@
+<?php
+  require_once "includes/functions.php";
+  require_once "includes/data-produk.php";
+  $judul_halaman = "Menu";
+  $halaman_aktif = "katalog";
+  require_once "includes/header.php";
+?>

@@ -1,0 +1,10 @@
+<?php
+  $produk = [
+    "nama" => "Kopi Susu Gula Aren",
+    "harga" => 18000,
+    "kategori" => "Kopi Susu",
+  ];
+
+  echo $produk["nama"];  // "Kopi Susu Gula Aren" — akses pakai KUNCI, bukan angka index
+  echo $produk["harga"]; // 18000
+?>

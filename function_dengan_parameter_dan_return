@@ -1,0 +1,8 @@
+<?php
+  function formatRupiah($angka) {
+    return "Rp " . number_format($angka, 0, ",", ".");
+  }
+
+  echo formatRupiah(18000); // "Rp 18.000"
+  echo formatRupiah(150000); // "Rp 150.000"
+?>

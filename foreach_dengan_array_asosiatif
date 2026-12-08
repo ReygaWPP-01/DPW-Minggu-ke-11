@@ -1,0 +1,7 @@
+<?php
+  $produk = ["nama" => "Kopi Susu Gula Aren", "harga" => 18000, "kategori" => "Kopi Susu"];
+
+  foreach ($produk as $kunci => $nilai) {
+    echo "$kunci: $nilai<br>";
+  }
+?>

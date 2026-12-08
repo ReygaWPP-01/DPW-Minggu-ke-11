@@ -1,0 +1,19 @@
+<?php
+  $data_produk = [
+    [
+      "id" => 1,
+      "nama" => "Kopi Susu Gula Aren",
+      "kategori" => "Kopi Susu",
+      "harga" => 18000,
+    ],
+    [
+      "id" => 2,
+      "nama" => "Americano",
+      "kategori" => "Kopi Hitam",
+      "harga" => 15000,
+    ],
+  ];
+
+  echo $data_produk[0]["nama"];  // "Kopi Susu Gula Aren" — akses BERTINGKAT: index dulu, baru kunci
+  echo $data_produk[1]["harga"]; // 15000
+?>

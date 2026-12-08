@@ -1,0 +1,14 @@
+<?php
+  $nama = "Reyga Widyanda Pratama Putra";
+  $nim = "3042026057";
+  $prodi = "D3 Teknologi Informasi";
+?>
+<!DOCTYPE html>
+<html lang="id">
+<body>
+  <h1>Profil Mahasiswa</h1>
+  <p>Nama: <?php echo $nama; ?></p>
+  <p>NIM: <?php echo $nim; ?></p>
+  <p>Prodi: <?php echo $prodi; ?></p>
+</body>
+</html>

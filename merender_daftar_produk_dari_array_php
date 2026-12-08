@@ -1,0 +1,7 @@
+<?php foreach ($data_produk as $produk): ?>
+  <p><?php echo $produk["nama"]; ?></p>
+<?php endforeach; ?>
+
+<?php foreach ($data_produk as $produk) { ?>
+  <p><?php echo $produk["nama"]; ?></p>
+<?php } ?>

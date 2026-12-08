@@ -1,0 +1,7 @@
+<?php
+  $harga_string = "18000"; // ini STRING, bukan angka
+  $jumlah = 2;              // ini INTEGER
+
+  $total = $harga_string * $jumlah; // PHP OTOMATIS mengubah "18000" jadi angka
+  echo $total; // 36000 (angka, bukan error!)
+?>

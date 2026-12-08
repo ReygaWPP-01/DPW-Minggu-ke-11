@@ -1,0 +1,16 @@
+<?php
+  $nama = "Kopi Susu Gula Aren";
+  $harga = 18000;
+
+  // Cara concatenation (titik)
+  echo "Nama: " . $nama . ", Harga: " . $harga;
+
+  // Cara interpolation — variabel LANGSUNG di dalam string kutip GANDA (bukan backtick seperti JS!)
+  echo "Nama: $nama, Harga: $harga";
+?>
+
+<?php
+  $nama = "Ahmad";
+  echo "Halo, $nama!";   // Output: Halo, Ahmad!  (variabel DIPROSES)
+  echo 'Halo, $nama!';   // Output: Halo, $nama!  (variabel TIDAK diproses, ditampilkan APA ADANYA!)
+?>

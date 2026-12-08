@@ -1,0 +1,10 @@
+<?php
+  $a = 10;
+  $b = 3;
+
+  echo $a + $b; // 13        OR Penjumlahan
+  echo $a - $b; // 7         OR Pengurangan
+  echo $a * $b; // 30        OR Perkalian
+  echo $a / $b; // 3.3333... OR Pembagian
+  echo $a % $b; // 1 (modulus, sama seperti JS) OR Sisa Bagi
+?>
